@@ -718,5 +718,21 @@
     "Free volume": "500 MB",
     "Shelf life": null,
     "Application": null
+  },
+  {
+    "Name": "<a href='https://wdfiles.ru'>WDFiles</a>",
+    "Type": "File sharing",
+    "Git": null,
+    "Free volume": "4 GB",
+    "Shelf life": 120,
+    "Application": null
+  },
+  {
+    "Name": "<a href='https://ru.files.fm'>ru.files.fm</a>",
+    "Type": "File sharing",
+    "Git": null,
+    "Free volume": "5 GB",
+    "Shelf life": 60,
+    "Application": null
   }
 ]
