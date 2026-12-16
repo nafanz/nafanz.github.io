@@ -216,6 +216,14 @@
     "Application": null
   },
   {
+    "Name": "<a href='https://file-share-pro.com'>FileShare Pro</a>",
+    "Type": "Cloud storage",
+    "Git": null,
+    "Free volume": "1 GB",
+    "Shelf life": null,
+    "Application": null
+  },
+  {
     "Name": "<a href='https://file.blackops.blue'>file.blackops.blue</a>",
     "Type": "File sharing",
     "Git": "<a href='https://github.com/dutchcoders/transfer.sh'>transfer.sh</a>",
